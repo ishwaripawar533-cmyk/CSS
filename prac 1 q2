@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Formatting Tags</title>
+</head>
+<body>
+
+    <script>
+        document.write("<h1>Welcome to CSS</h1>");
+        document.write("<p><b>This text is bold.</b></p>");
+        document.write("<p><i>This text is italic.</i></p>");
+        document.write("<p><u>This text is underlined.</u></p>");
+    
+    </script>
+
+</body>
+</html>
